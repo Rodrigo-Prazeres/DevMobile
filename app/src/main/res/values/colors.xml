@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="verde_fundo">#33A08A</color>
+    <color name="roxo_botao">#6750A4</color>
+
+    <color name="cinza_botao_servico">#A3B1AA</color>
+    <color name="texto_escuro">#49454F</color>
+    <color name="texto_cinza">#79747E</color>
+</resources>

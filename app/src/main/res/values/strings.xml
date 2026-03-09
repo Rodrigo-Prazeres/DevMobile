@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">AppDeLayouts</string>
+
+    <string name="hint_email">E-mail</string>
+    <string name="hint_senha">Senha</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_cadastro">Cadastro</string>
+
+    <string name="titulo_seguros">Seguros XPTO</string>
+    <string name="secao_servicos">Serviços</string>
+    <string name="btn_automoveis">Automóveis</string>
+    <string name="btn_imoveis">Imóveis</string>
+    <string name="secao_novidades">Novidades</string>
+    <string name="texto_desconto">Descontos de 5% ao assinar esse mês!</string>
+    <string name="secao_ajuda">Precisa de ajuda?</string>
+    <string name="btn_contato">Entre em contato</string>
+</resources>
