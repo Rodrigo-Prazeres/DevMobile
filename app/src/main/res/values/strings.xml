@@ -14,4 +14,14 @@
     <string name="texto_desconto">Descontos de 5% ao assinar esse mês!</string>
     <string name="secao_ajuda">Precisa de ajuda?</string>
     <string name="btn_contato">Entre em contato</string>
+    <string name="titulo_header">Exercício de Layouts em Kotlin</string>
+    <string name="check_notificacoes">Habilitar Notificações</string>
+    <string name="label_nome">Insira seu nome:</string>
+    <string name="hint_nome">Digite seu nome aqui</string>
+    <string name="status_label">Status: </string>
+    <string name="status_ativo">Notificações Ativadas</string>
+    <string name="mensagem_label">Mensagem: </string>
+    <string name="mensagem_boas_vindas">Bem vindo ao Kotlin!</string>
+    <string name="btn_enviar">ENVIAR</string>
+
 </resources>
